@@ -1,0 +1,49 @@
+{
+  "json_format_version": [1, 0],
+  "smartctl": {
+    "version": [7, 4],
+    "argv": ["smartctl", "-j", "-a", "disk0"],
+    "exit_status": 0
+  },
+  "device": {
+    "name": "disk0",
+    "info_name": "disk0",
+    "type": "nvme",
+    "protocol": "NVMe"
+  },
+  "model_name": "APPLE SSD AP0512Z",
+  "serial_number": "SAMPLE0000000001",
+  "firmware_version": "1234.100",
+  "nvme_pci_vendor": { "id": 4203, "subsystem_id": 4203 },
+  "nvme_total_capacity": 500277792768,
+  "user_capacity": { "blocks": 122138133, "bytes": 500277792768 },
+  "logical_block_size": 4096,
+  "nvme_number_of_namespaces": 3,
+  "smart_support": { "available": true, "enabled": true },
+  "smart_status": {
+    "passed": true,
+    "nvme": { "value": 0 }
+  },
+  "nvme_smart_health_information_log": {
+    "critical_warning": 0,
+    "temperature": 34,
+    "available_spare": 100,
+    "available_spare_threshold": 99,
+    "percentage_used": 3,
+    "data_units_read": 315482211,
+    "data_units_written": 202659135,
+    "host_reads": 4021388765,
+    "host_writes": 2387750012,
+    "controller_busy_time": 0,
+    "power_cycles": 412,
+    "power_on_hours": 2874,
+    "unsafe_shutdowns": 9,
+    "media_errors": 0,
+    "num_err_log_entries": 0,
+    "warning_temp_time": 0,
+    "critical_comp_time": 0
+  },
+  "temperature": { "current": 34 },
+  "power_cycle_count": 412,
+  "power_on_time": { "hours": 2874 }
+}
